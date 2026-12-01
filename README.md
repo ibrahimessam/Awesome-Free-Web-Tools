@@ -47,6 +47,7 @@ Optimize your listings and analyze profitability for Etsy, Amazon, and Redbubble
 
 ---
 
+* **[PicYep](https://picyep.com/)** - AI image and short-video generator from a prompt or a photo; free credits on signup.
 ## 🔒 Why Use Client-Side Tools?
 1. ​**Privacy:** Your sensitive files never leave your device.
 2. ​**Speed & UI:** Instant processing using your local browser power, wrapped in a fast, 100% mobile-friendly design.
