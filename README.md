@@ -44,6 +44,7 @@ Optimize your listings and analyze profitability for Etsy, Amazon, and Redbubble
 * **[Digital Product Title Analyzer](https://doittoolz.blogspot.com/2026/04/digital-product-title-analyzer.html)** - Optimize your product titles for better SEO and click-through rates.
 * **[Etsy Profit & Fee Calculator](https://doittoolz.blogspot.com/2026/04/etsy-profit-margin-fee-calculator.html)** - Calculate exact fees and profit margins for your Etsy listings.
 * **[Redbubble & Zazzle Tag Separator](https://doittoolz.blogspot.com/2026/04/redbubble-zazzle-tag-separator.html)** - Instantly format and clean tags for POD platforms.
+* **[Marginly](https://marginly.acebiomedlabs.com/)** - Profit per order, margin, break-even ROAS and max CPA/CPC from your price, costs and marketplace fees (Shopify, Amazon, Etsy, eBay); runs in the browser, no signup.
 
 ---
 
