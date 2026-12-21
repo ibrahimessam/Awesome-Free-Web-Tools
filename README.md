@@ -47,7 +47,11 @@ Optimize your listings and analyze profitability for Etsy, Amazon, and Redbubble
 
 ---
 
-### 🖼️ 5. Image & Pixel Art Tools\nTools for creating pixel-art images directly in the browser.\n* **[PixelArtHive](https://pixelarthive.com/)** - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.\n\n## 🔒 Why Use Client-Side Tools?
+### 🖼️ 5. Image & Pixel Art Tools
+Tools for creating pixel-art images directly in the browser.
+* **[PixelArtHive](https://pixelarthive.com/)** - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
+
+## 🔒 Why Use Client-Side Tools?
 1. ​**Privacy:** Your sensitive files never leave your device.
 2. ​**Speed & UI:** Instant processing using your local browser power, wrapped in a fast, 100% mobile-friendly design.
 3. **​Smart UX:** Easily navigate between tools with dynamic filtering and share them instantly with clean social buttons.
